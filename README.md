@@ -3,7 +3,7 @@
 **▶ [Open the presentation](https://bibek-cse.github.io/GenAI-Agentic-AI-Governance/)**
 
 Generative and agentic AI: how it works, how it is misused, and how to defend against it.
-A 2-hour, 85-slide training session for defence technical officers, directors and IES officers.
+A 2-hour, 86-slide training session for defence technical officers, directors and IES officers.
 Presented by **Dr. Chandranath Adak**, **CVPR LAB**, IIT Patna.
 
 [![Title slide](assets/preview.jpg)](https://bibek-cse.github.io/GenAI-Agentic-AI-Governance/)
