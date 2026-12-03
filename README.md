@@ -25,5 +25,7 @@ Includes our lab's work: writer identification with diffusion (WACV 2026), Visio
 
 **Offline:** download the repo and open `index.html` in Chrome or Edge.
 
+**All slides as images:** [`slides/`](slides) (86 JPGs, 1920×1080) · **PDF:** [GenAI_Agentic_AI_Governance_slides.pdf](GenAI_Agentic_AI_Governance_slides.pdf) (videos appear as still frames)
+
 ---
 <sub>© CVPR Lab, IIT Patna</sub>
