@@ -38,7 +38,7 @@ The talk follows one thread: how today's generative and agentic AI is built, how
 | 63–68 | **Passive detection:** forensic tells, frequency traces, SIDA (CVPR 2025), where detectors fail |
 | 69–73 | **Proactive defence:** diffusion-latent watermarking (ICPR 2026), Glaze, adversarial robustness |
 | 74–77 | **Source attribution:** SAiW (Source-Attributable Invisible Watermarking): architecture, encoder and decoder |
-| 78–82 | **Closing:** key takeaways, Q&A, references, the CVPR Lab team and collaborators |
+| 78–82 | **Closing:** key takeaways, the CVPR Lab team and collaborators, references, Q&A |
 
 <p align="center">
   <img src="assets/threat-matrix.jpg" width="49%" alt="Threat matrix slide">
@@ -84,7 +84,7 @@ To run it offline, download the repository and open `index.html`; no server is n
 
 * The deck shows real-world news coverage of deepfake incidents for training purposes; each slide names its sources.
 * Face-swap and watermarking demos use photos of volunteers who consented to their use in this training.
-* Figures from published papers (SIDA, Glaze, SAiW, ICPR 2026) are credited on their slides and in the references (slide 80).
+* Figures from published papers (SIDA, Glaze, SAiW, ICPR 2026) are credited on their slides and in the references (slide 81).
 
 ## Citation
 
