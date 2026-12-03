@@ -2,8 +2,8 @@
 
 **▶ [Open the presentation](https://bibek-cse.github.io/GenAI-Agentic-AI-Governance/)**
 
-A 2-hour training deck on generative and agentic AI: how it works, how it is misused, and how to defend against it.
-Presented by Dr. Chandranath Adak, CVPR Lab, IIT Patna.
+Generative and agentic AI: how it works, how it is misused, and how to defend against it.
+Presented by **Dr. Chandranath Adak**, **CVPR LAB**, IIT Patna.
 
 [![Title slide](assets/preview.jpg)](https://bibek-cse.github.io/GenAI-Agentic-AI-Governance/)
 
